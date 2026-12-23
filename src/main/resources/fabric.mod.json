@@ -6,7 +6,7 @@
   "description": "Audits which block data an ordinary client receives. Client-side only.",
   "license": "CC0-1.0",
   "environment": "client",
-  "entrypoints": { "client": ["veilbreaker.VeilbreakerClient"] },
+    "entrypoints": { "client": ["veilbreaker.VeilbreakerClient", "veilbreaker.Highlighter"] },
   "depends": {
     "fabricloader": ">=0.20.1",
     "minecraft": "~26.4.1",
