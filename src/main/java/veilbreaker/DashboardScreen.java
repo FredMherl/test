@@ -64,7 +64,10 @@ public final class DashboardScreen extends Screen {
     private void select(int index) {
         tab = index;
         page = 0;
-        for (Button b : oreButtons) b.visible = tab == 1;
+                for (Button b : oreButtons) {
+            removeWidget(b);
+            if (tab == 1) addRenderableWidget(b);
+        }
     }
 
     private void radius(int change) {
